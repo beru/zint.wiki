@@ -9,3 +9,5 @@ zint -o test_mode4.svg -b 57 --mode=5 -d "test"
 zint -o test_mode5.svg -b 57 --mode=5 -d "test"
 zint -o test_mode6.svg -b 57 --mode=6 -d "test"
 ```
+
+https://github.com/woo-j/OkapiBarcode/issues/53
